@@ -1,19 +1,11 @@
-# Data Skills for Neuroscientists
+# Data Exploration
 
-This material accompanies the Powerpoint presentation for the UCL Biosciences workshop on Data Skills for Neuroscientists.
+These are some explorations with the data.
 
-Please contact p.gleeson -at- ucl.ac.uk for more information. 
+The thing i did so far is trying to classify Golgi cells reponding to air puff and movements. though the data is not large enough, we can see in one example the neurons were more ' focuses ' after many aif puffs and movements.
 
-## Example Jupyter Notebook
+Next, we will try to decode (or to see if it can decode) the relationship between movement speed and golgi activity. 
 
-There is a simple Jupyter Notebook in this repo showing plots of some example data. 
 
-[View this notebook on GitHub.](https://github.com/OpenNeuroAI/DataSkillsforNeuroscientists/blob/main/notebooks/GurnaniData.ipynb)
-
-<!-- Colab is not trivial to use... It won't include all files in the repository, as Binder does
-<a target="_blank" href="https://colab.research.google.com/github/OpenNeuroAI/DataSkillsforNeuroscientists/blob/main/notebooks/GurnaniData.ipynb">
-  <img src="https://colab.research.google.com/assets/colab-badge.svg" alt="Open In Colab"/>
-</a>-->
-
-[![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/OpenNeuroAI/DataSkillsforNeuroscientists/HEAD)
+[![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/Cobbandthefaith/DataExplorationOn-Harsha-Gurnani-R.-Angus-Silver-2021-Data.git/HEAD)
 
